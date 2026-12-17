@@ -2,6 +2,29 @@
 
 A comprehensive Python tool that automates LinkedIn connection scraping, intelligent segmentation, and export to Notion databases for networking lead management.
 
+## Live demo
+
+**https://reachwise-production.up.railway.app**
+
+ReachWise is the web UI on top of this pipeline: import your LinkedIn CSVs, browse your segmented network, build an outreach queue, and generate personalized messages saved to Notion.
+
+## Personalized messages (stored in Notion)
+
+Ask ReachWise to write outreach for the people you pick. Drafts are saved as rows in your **Outreach Messages** Notion database — not stored locally.
+
+1. **Import your network** — on the Import page, upload `Connections.csv` (and optionally `Invitations.csv`). Contacts are segmented automatically (PMs, CEOs/Founders, Columbia alumni, etc.).
+2. **Tell it who to reach out to** — on the **Outreach queue** page, type a prompt such as:
+   - `3 Columbia PMs at Google`
+   - `5 founders in fintech`
+   - `university recruiters at consulting firms`
+
+   Matching contacts are added to the queue. Your prompt is saved as each row's **queue note**, which steers the tone and angle of the message. You can also add people manually or edit a row's note.
+3. **Generate** — click Generate on a queued contact. The message is personalized using their role, company, and segment, your profile, the queue note, and `outreach_guidelines.txt`.
+4. **Review in Notion** — the draft is written to the **Outreach Messages** database (one row per contact; regenerating updates the same row). Use **View in Outreach Messages** to open it, edit it, and send it yourself on LinkedIn.
+5. **Track it** — mark messages sent or replied to; follow-ups come due after 7 days by default.
+
+Setup: set `NOTION_API_KEY` and `NOTION_DB_OUTREACH_MESSAGES` in `.env` and share the Outreach Messages database with your Notion integration (Can edit). Add `OPENAI_API_KEY` to let an LLM pick contacts from your prompt; without it, prompts use keyword and segment matching. See [REACHWISE.md](REACHWISE.md) for running the web app locally.
+
 ## Features
 
 - **Automated LinkedIn Scraping**: Uses Playwright to scrape your connections and people you follow
