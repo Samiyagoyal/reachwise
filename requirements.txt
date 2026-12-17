@@ -1,0 +1,6 @@
+playwright==1.42.0
+python-dotenv==1.0.1
+notion-client==2.2.1
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17

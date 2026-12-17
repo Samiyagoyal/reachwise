@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Output files
+connections.json
+enriched_profiles.json
+data/
+
+# Frontend
+frontend/node_modules/
+web/static/
+*.png
+*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Personal data / PII — never commit
+Connections.csv
+Invitations.csv
+*.csv
+my_profile.txt
+export_log.txt
+export_test_log.txt
+*.ipynb
+.cursor/
+.agents/

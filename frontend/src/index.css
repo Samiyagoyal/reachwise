@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: #f7f5f0;
+  color: #1a1a1a;
+  margin: 0;
+}
