@@ -2,9 +2,7 @@
 
 A comprehensive Python tool that automates LinkedIn connection scraping, intelligent segmentation, and export to Notion databases for networking lead management.
 
-## Live demo
-
-**https://reachwise-production.up.railway.app**
+## ReachWise web UI
 
 ReachWise is the web UI on top of this pipeline: import your LinkedIn CSVs, browse your segmented network, build an outreach queue, and generate personalized messages saved to Notion.
 
